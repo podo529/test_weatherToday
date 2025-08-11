@@ -1,0 +1,29 @@
+@media screen and (min-width:320px) {
+    #wrap {margin:0 auto; background-color: #578FCA;}
+    #wrap header {display:flex; justify-content:space-between; padding:50px 15px; margin-bottom:66px;}
+    #wrap header h1 {font-size:2rem; font-weight:500; color:#A1E3F9;}
+    #wrap header button {width:42px;}
+    #wrap header button img {width:100%;}
+    #wrap main {}
+    #wrap main .text {padding:0 15px; display:flex; flex-flow:column nowrap; gap:20px; justify-content:space-between;}
+    #wrap main .text .country {font-size:1rem; font-weight:200; color:#fff;}
+    #wrap main .text .country em {font-size:1.5rem; color:#D1F8EF;}
+    #wrap main .text .temperature {font-size:1.563rem; font-weight:300; color:#fff;}
+    #wrap main .text .temperature em {color:#D1F8EF;}
+    #wrap main .icon {display:flex; flex-flow:column nowrap;align-items:center; padding:74px 15px 52px;}
+    #wrap main .icon img {width:80px; margin-bottom:22px;}
+    #wrap main .icon span {font-size:1rem; font-weight:300; color:#fff;}
+    #wrap main .icon span em {font-size:3.125rem; color:#D1F8EF;}
+    #wrap main .bg_img {height:455px; width:100%; overflow:hidden;}
+    #wrap main .bg_img img {height:100%; width:100%; object-fit:cover;}
+}
+@media screen and (min-width:768px) {
+    #wrap header {padding:50px 80px;}
+    #wrap main .text {flex-flow:row nowrap; padding:0 80px;}
+}
+@media screen and (min-width:1024px) {
+    #wrap header {padding:70px 120px;}
+    #wrap main .text {padding:0 120px; flex-flow:row nowrap;}
+    #wrap main .icon {padding:74px 120px; flex-flow:row nowrap; gap:30px; align-items:flex-end;}
+    #wrap main .icon img {width:150px;}
+}

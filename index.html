@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>오늘의 날씨</title>
+    <link rel="stylesheet" href="./styles/reset.css">
+    <link rel="stylesheet" href="./styles/index.css">
+    <script src="./scripts/index.js" defer></script>
+    <script src="./scripts/weather.js" defer></script>
+</head>
+<body>
+    <div id="wrap">
+        <header>
+            <h1>오늘의 날씨</h1>
+            <button type="button"><img src="./images/refresh.png" alt=""></button>
+        </header>
+        <main>
+            <div class="text">
+                <p class="country"><em>Seoul</em> 은</p>
+                <p class="temperature"><em>24°C</em></p>
+            </div>
+            <div class="icon">
+                <img src="./images/sun.png" alt="">
+                <span>현재<em>맑음</em>입니다.</span>
+            </div>
+            <div class="bg_img">
+                <img src="./images/bg_sun.jpg" alt="">
+            </div>
+        </main>
+    </div>
+</body>
+</html>
